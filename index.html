@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie Mangas Créatifs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🏮 Galerie Mangas Créatifs 🗡️</h1>
+        <p>Découvrez des artworks époustouflants de vos mangas préférés !</p>
+    </header>
+    
+    <main class="galerie" id="galerie">
+        <figure class="carte-manga" data-manga="onepiece">
+            <img src="https://picsum.photos/400/600?random=1" alt="Luffy - One Piece" loading="lazy">
+            <figcaption>Luffy & Gear 5 <br><small>One Piece</small></figcaption>
+        </figure>
+        
+        <figure class="carte-manga" data-manga="naruto">
+            <img src="https://picsum.photos/400/600?random=2" alt="Mode Baryon - Naruto" loading="lazy">
+            <figcaption>Mode Baryon <br><small>Naruto</small></figcaption>
+        </figure>
+        
+        <figure class="carte-manga" data-manga="dragonball">
+            <img src="https://picsum.photos/400/600?random=3" alt="Goku Ultra Instinct" loading="lazy">
+            <figcaption>Ultra Instinct <br><small>Dragon Ball</small></figcaption>
+        </figure>
+        
+        <figure class="carte-manga" data-manga="attaqueontitan">
+            <img src="https://picsum.photos/400/600?random=4" alt="Eren Titan Originel" loading="lazy">
+            <figcaption>Titan Originel <br><small>Attaque des Titans</small></figcaption>
+        </figure>
+        
+        <figure class="carte-manga" data-manga="jujutsu">
+            <img src="https://picsum.photos/400/600?random=5" alt="Domaine Sukuna" loading="lazy">
+            <figcaption>Sanctuaire Malveillant <br><small>Jujutsu Kaisen</small></figcaption>
+        </figure>
+        
+        <figure class="carte-manga" data-manga="demonslayer">
+            <img src="https://picsum.photos/400/600?random=6" alt="Respiration du Soleil Tanjiro" loading="lazy">
+            <figcaption>Respiration du Soleil <br><small>Demon Slayer</small></figcaption>
+        </figure>
+    </main>
+    
+    <!-- Modal Boîte Lumière Pro avec Navigation -->
+    <div id="modal-boite-lumiere" class="modal">
+        <span class="fermer">&times;</span>
+        <button class="fleche-nav fleche-gauche" id="prev-btn"><</button>
+        <img class="contenu-modal" id="image-modal">
+        <button class="fleche-nav fleche-droite" id="next-btn">></button>
+        <div class="legende" id="legende-texte"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
